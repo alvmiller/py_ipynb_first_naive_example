@@ -3,6 +3,7 @@
 # https://jupyter.org/install
 # https://www.geeksforgeeks.org/python/how-to-run-an-ipynb-jupyter-notebook-from-terminal/
 # https://www.dataquest.io/blog/jupyter-notebook-tutorial/
+# https://swcarpentry.github.io/python-novice-gapminder/aio.html
 
 # PyCharm
 # Jupyter
@@ -23,4 +24,5 @@ time.sleep(3)
 
 def say_hello(recipient):
     return 'Hello, {}!'.format(recipient)
+
 say_hello('Friend')

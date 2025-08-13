@@ -1,0 +1,26 @@
+# https://stackoverflow.com/questions/57502484/what-is-the-difference-between-a-py-file-and-ipynb-file
+# https://docs.jupyter.org/en/latest/running.html
+# https://jupyter.org/install
+# https://www.geeksforgeeks.org/python/how-to-run-an-ipynb-jupyter-notebook-from-terminal/
+# https://www.dataquest.io/blog/jupyter-notebook-tutorial/
+
+# PyCharm
+# Jupyter
+
+# pip install jupyterlab
+# pip install notebook
+
+# jupyter lab
+# jupyter notebook
+
+
+# Example:
+
+print('Hello World!') 
+
+import time
+time.sleep(3)
+
+def say_hello(recipient):
+    return 'Hello, {}!'.format(recipient)
+say_hello('Friend')
